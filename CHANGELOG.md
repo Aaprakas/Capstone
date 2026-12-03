@@ -61,5 +61,5 @@ Initial in-memory FastAPI modular monolith (Steps 1–8).
 - **OpenAPI documentation (Step 7):** request examples for `DeviceCreate` and `StatusUpdate`, and documented 404 and 409 responses.
 - **Service tests (Step 8):** fresh repository and service per test, covering registration, duplicate IDs, missing IDs, and the alert transition rules.
 
-[0.2.0]: https://github.com/Aaprakas/Capstone/compare/819f9ca...v0.2.0
-[0.1.0]: https://github.com/Aaprakas/Capstone/commit/819f9ca
+[0.2.0]: https://github.com/Aaprakas/Capstone/compare/a9ec124bfee52aa4e43854c5fbe810f45ffacf71...v0.2.0
+[0.1.0]: https://github.com/Aaprakas/Capstone/commit/a9ec124bfee52aa4e43854c5fbe810f45ffacf71
